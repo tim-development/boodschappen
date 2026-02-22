@@ -1,0 +1,45 @@
+/* ------------------------------------------------------------------------------------------------------------------ */
+
+body {
+  background-color: #FFFFCC;
+}
+button {
+  background-color: lightgreen;
+  border: 1px solid lightseagreen;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 15px;
+  font-weight: bolder;
+}
+table {
+  border-spacing: 20px;
+  font-family: arial, sans-serif;
+}
+td {
+  width: 120px;
+  padding: 10px;
+  text-align: left;
+}
+#table thead th {
+  background-color: lightskyblue;
+  border-left: 8px solid lightseagreen;
+}
+#table tbody td {
+  border-right: 8px solid #FFCCCC;
+}
+#table tbody tr:nth-child(even) {
+  background-color: #CCFFFF;
+}
+#table tbody tr:nth-child(odd) {
+  background-color: #CCFFFF;
+}
+#table tfoot td {
+  background-color: lightgreen;
+  border-top: 8px solid lightskyblue;
+  border-right: 8px solid lightskyblue;
+}
+.subtotalCosts, .totalCosts {
+  text-align: right;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------ */
